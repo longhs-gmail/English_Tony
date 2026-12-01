@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English For Kids</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌈 English For Kids 🌈</h1>
+    <p>Let's learn English together!</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <img id="image" src="https://cdn-icons-png.flaticon.com/512/616/616408.png">
+        <h2 id="word">CAT</h2>
+
+        <button onclick="speakWord()">
+            🔊 Nghe phát âm
+        </button>
+
+        <button onclick="nextWord()">
+            ▶ Từ tiếp theo
+        </button>
+    </div>
+
+    <div class="quiz">
+        <h2>🎯 Chọn đúng từ</h2>
+
+        <img id="quizImage"
+             src="https://cdn-icons-png.flaticon.com/512/616/616408.png">
+
+        <div id="options"></div>
+
+        <p id="result"></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
