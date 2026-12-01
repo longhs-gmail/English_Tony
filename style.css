@@ -1,0 +1,60 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    text-align:center;
+    background:linear-gradient(
+    135deg,#87CEEB,#FFE66D);
+}
+
+header{
+    background:#FF6B6B;
+    color:white;
+    padding:20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
+
+.card,
+.quiz{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+img{
+    width:200px;
+    height:200px;
+    object-fit:contain;
+}
+
+button{
+    margin:10px;
+    padding:12px 20px;
+    border:none;
+    background:#4ECDC4;
+    color:white;
+    font-size:18px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#26A69A;
+}
+
+.option{
+    display:block;
+    width:200px;
+    margin:10px auto;
+}
+
+#result{
+    font-size:24px;
+    font-weight:bold;
+}
